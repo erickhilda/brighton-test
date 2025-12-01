@@ -1,9 +1,7 @@
 const counter = 77777;
 
-// Format angka dengan separator ribuan menggunakan koma
 const formattedCounter = counter.toLocaleString("en-US");
 
-// Tampilkan pada halaman
 document.getElementById("counter-display").textContent = formattedCounter;
 
 const personName = "Erick Hilda";
@@ -13,7 +11,7 @@ const fullName = personName + " " + nameSuffix;
 document.getElementById("full-name-display").textContent = personName;
 
 function replaceOwithA(text) {
-  return text.replace(/o/g, "A");
+  return text.replace(/[oO]/g, "A");
 }
 
 var replacedName = replaceOwithA(fullName);
