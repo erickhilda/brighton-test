@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Landing page template untuk produk dan layanan"
+    />
+    <title>JetSet - Landing Page Template</title>
+    <link rel="stylesheet" href="styles/main.css" />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+      <div class="container">
+        <div class="nav-wrapper">
+          <div class="logo">
+            <a href="#home">
+              <img src="assets/icon/logo.svg" alt="Logo" class="logo-icon" />
+              JetSet
+            </a>
+          </div>
+          <ul class="nav-menu" id="navMenu">
+            <li><a href="#documents" class="nav-link">Documents</a></li>
+            <li><a href="#teams" class="nav-link">Teams</a></li>
+            <li><a href="#wallets" class="nav-link">Wallets</a></li>
+            <li><a href="#apps" class="nav-link">Apps</a></li>
+            <li>
+              <button
+                class="btn btn-navbar"
+                onclick="window.location.href='#contact'"
+              >
+                Stay connected
+              </button>
+            </li>
+          </ul>
+          <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <h1 class="hero-title">JetSet is for travelers</h1>
+          <p class="hero-subtitle">
+            Streamlined travel ecosystem built on blockchain technology
+          </p>
+          <a href="#features" class="hero-get-started">
+            <span class="hero-get-started-text">Get Started</span>
+            <img
+              src="assets/icon/arrow-right.svg"
+              alt="Arrow right"
+              class="arrow-right-icon"
+            />
+          </a>
+        </div>
+        <div class="hero-image">
+          <img
+            src="assets/image/Travelers-amico.svg"
+            alt="Hero illustration"
+            class="hero-illustration"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">
+            The future of the travel industry has arrived
+          </h2>
+          <p class="section-subtitle">
+            We are building a new type of token that will revolutionize travel
+          </p>
+        </div>
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">
+              <img
+                src="assets/icon/plane.svg"
+                alt="Plane icon"
+                class="feature-icon-svg"
+              />
+            </div>
+            <h3 class="feature-title">Built for travelers by travelers</h3>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">
+              <img
+                src="assets/icon/usd.svg"
+                alt="USD icon"
+                class="feature-icon-svg"
+              />
+            </div>
+            <h3 class="feature-title">
+              A $1.22 trillion dollar industry annually
+            </h3>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon-wrapper">
+              <img
+                src="assets/icon/waypoints.svg"
+                alt="Waypoints icon"
+                class="feature-icon-svg"
+              />
+            </div>
+            <h3 class="feature-title">
+              Connecting the virtual world with the real world
+            </h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script src="script/main.js"></script>
+  </body>
+</html>
